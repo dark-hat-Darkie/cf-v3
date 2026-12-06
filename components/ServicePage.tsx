@@ -22,7 +22,7 @@ const FALLBACK_CASE = 'tripking';
 /** [CodeFlee, typical agency] */
 const DIFFERENCE: [string, string][] = [
   ['Fixed-price scope, paid in milestones', 'Hourly billing surprises'],
-  ['Senior engineers from kick-off to launch', 'Junior teams behind the proposal'],
+  ['The same experienced engineers from kick-off to launch', 'Junior teams behind the proposal'],
   ['Bi-weekly demos and a Slack you actually want', 'Mid-project radio silence'],
   ['You own the code, repos and infra from day one', 'Locked codebase or vendor lock-in'],
   ['30 days of bug fixes baked in', '"Done" means deployed and ghosted'],
@@ -282,7 +282,7 @@ export default function ServicePage({ service: s }: { service: ServiceData }) {
               <span className="cf-eyebrow">The engagement</span>
               <h2 className="cf-h2">Most agencies do this. <span className="cf-dim">We do the opposite.</span></h2>
             </div>
-            <p className="cf-lead">Fixed scope, fixed price, senior people, and four promises that make this a safe yes.</p>
+            <p className="cf-lead">Fixed scope, fixed price, experienced people, and four promises that make this a safe yes.</p>
           </div>
 
           <div className="cf-sv-engage">

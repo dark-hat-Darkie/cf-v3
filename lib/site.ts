@@ -32,8 +32,8 @@ export const site = {
   url: siteUrl(process.env.SITE_URL),
   title: 'CodeFlee | Digital Studio · Dhaka',
   description:
-    'A senior engineering & design studio in Dhaka. From product thinking to launch-day comms, we sweat the details so your team can move.',
-  tagline: 'A senior engineering studio in Dhaka, shipping work for founders who sweat the details.',
+    'A young, experienced engineering & design studio in Dhaka. From product thinking to launch-day comms, we sweat the details so your team can move.',
+  tagline: 'A young engineering studio in Dhaka, shipping work for founders who sweat the details.',
 
   email: 'hello@codeflee.com',
   whatsapp: {

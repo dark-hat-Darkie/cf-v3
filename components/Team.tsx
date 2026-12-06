@@ -14,10 +14,10 @@ export default function Team() {
         <div className="cf-head">
           <div>
             <span className="cf-eyebrow">The humans</span>
-            <h2 className="cf-h2">A small team. <span className="cf-dim">Every hire, senior.</span></h2>
+            <h2 className="cf-h2">A young team. <span className="cf-dim">Already 4 to 7 years in.</span></h2>
           </div>
           <p className="cf-lead">
-            No juniors sold as seniors, no agency bait-and-switch. The people in your Slack channel are the ones who ship.
+            Each of us has spent 4 to 7 years shipping real products, and we still get a kick out of the work. No hand-offs, no bait-and-switch. The people in your Slack channel are the ones who ship.
           </p>
         </div>
         <ul className="cf-team">

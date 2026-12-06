@@ -66,7 +66,7 @@ export default async function Image() {
 
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', fontSize: 27, color: 'rgba(248,244,238,0.62)' }}>
-            Dhaka · Senior engineering &amp; design
+            Dhaka · Engineering &amp; design studio
           </div>
           <div style={{ display: 'flex', fontSize: 27, fontWeight: 500, color: '#C4A1FF' }}>
             codeflee.com
