@@ -107,7 +107,7 @@ export const SERVICES: ServiceData[] = [
       { title: '30-day support', desc: 'Bug fixes and minor iterations in the first 30 days post-launch. No billable surprises.' },
     ],
     tech: ['Next.js', 'TypeScript', 'React', 'PostgreSQL', 'Tailwind CSS', 'Vercel', 'Prisma', 'Redis', 'Stripe', 'tRPC', 'GraphQL', 'Bun'],
-    starting: '$12,000',
+    starting: '$2,500',
     timeline: '6–12 weeks',
   },
   {
@@ -178,7 +178,7 @@ export const SERVICES: ServiceData[] = [
       { title: '90-day support', desc: 'Bug fixes, OS update patches, and minor feature iterations for 3 months post-launch.' },
     ],
     tech: ['React Native', 'Expo', 'Swift', 'Kotlin', 'Firebase', 'RevenueCat', 'Amplitude', 'Fastlane', 'TestFlight', 'GraphQL', 'Zustand', 'MMKV'],
-    starting: '$18,000',
+    starting: '$4,000',
     timeline: '10–18 weeks',
   },
   {
@@ -249,7 +249,7 @@ export const SERVICES: ServiceData[] = [
       { title: 'Developer annotations', desc: 'Every screen annotated with spacing, behavior notes, and implementation guidance.' },
     ],
     tech: ['Figma', 'FigJam', 'Principle', 'Framer', 'Maze', 'Hotjar', 'Miro', 'Lottie', 'ProtoPie', 'Zeroheight', 'Storybook', 'Chromatic'],
-    starting: '$8,000',
+    starting: '$1,500',
     timeline: '4–8 weeks',
   },
   {
@@ -320,7 +320,7 @@ export const SERVICES: ServiceData[] = [
       { title: 'Social media kit', desc: 'Profile assets, story templates, cover images, and on-brand post templates.' },
     ],
     tech: ['Figma', 'After Effects', 'Lottie', 'Illustrator', 'Blender', 'Principle', 'Framer', 'Brandpad', 'Spline', 'Cinema 4D', 'DaVinci', 'Rive'],
-    starting: '$6,000',
+    starting: '$1,000',
     timeline: '3–6 weeks',
   },
   {
@@ -391,7 +391,7 @@ export const SERVICES: ServiceData[] = [
       { title: 'CMS integration', desc: 'Optional: CMS-controlled scene parameters so your team can iterate without code.' },
     ],
     tech: ['Three.js', 'GLSL', 'GSAP', 'Lenis', 'WebGPU', 'Blender', 'Draco', 'KTX2', 'React Three Fiber', 'Vite', 'Spline', 'Rive'],
-    starting: '$14,000',
+    starting: '$3,000',
     timeline: '6–10 weeks',
   },
   {
@@ -462,7 +462,7 @@ export const SERVICES: ServiceData[] = [
       { title: 'Performance audit', desc: 'Core Web Vitals report targeting 90+ Lighthouse on mobile and desktop.' },
     ],
     tech: ['Shopify Plus', 'Next.js', 'Stripe', 'Klaviyo', 'GA4', 'Sanity', 'GraphQL', 'Algolia', 'Contentful', 'Vercel', 'Hydrogen', 'Remix'],
-    starting: '$15,000',
+    starting: '$3,500',
     timeline: '8–14 weeks',
   },
 ];
