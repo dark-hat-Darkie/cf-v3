@@ -44,7 +44,7 @@ function faqs(s: ServiceData) {
     },
     {
       q: 'How is payment structured?',
-      a: `50% to start, 25% at the mid-point demo, 25% at launch. We use Stripe invoices, in USD. For ${s.starting}+ engagements we can split into monthly retainers if it fits your runway better.`,
+      a: `50% to start, 25% at the mid-point demo, 25% at launch. We use Stripe invoices, in USD. For longer engagements we can split it into monthly payments if that fits your runway better.`,
     },
     {
       q: 'What if scope changes mid-project?',

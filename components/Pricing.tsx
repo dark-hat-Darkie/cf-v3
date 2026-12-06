@@ -3,9 +3,9 @@ import { contactHref } from '@/lib/site';
 import { ArrowIcon, CheckIcon } from './site/icons';
 
 const tiers = [
-  { name: 'Sprint', price: '$8K', sub: 'Fixed-scope, 2-week MVP', list: ['Landing page or micro-site', '2 design directions', 'Hand-off + deploy', '1 round of revisions'] },
-  { name: 'Product', price: '$24K', sub: 'From 6 weeks, ships weekly', list: ['Full product build', 'Design system + motion', 'Analytics & QA', 'Weekly demos'], featured: true },
-  { name: 'Retainer', price: '$12K', sub: 'Per month · rolling', list: ['Dedicated core team', 'Roadmap + experiments', 'Async + weekly sync', 'Cancel anytime'] },
+  { name: 'Sprint', price: '$1K', sub: 'Fixed-scope, 2-week MVP', list: ['Landing page or micro-site', '2 design directions', 'Hand-off + deploy', '1 round of revisions'] },
+  { name: 'Product', price: '$5K', sub: 'From 6 weeks, ships weekly', list: ['Full product build', 'Design system + motion', 'Analytics & QA', 'Weekly demos'], featured: true },
+  { name: 'Retainer', price: '$3K', sub: 'Per month · rolling', list: ['Dedicated core team', 'Roadmap + experiments', 'Async + weekly sync', 'Cancel anytime'] },
 ];
 
 export default function Pricing() {
