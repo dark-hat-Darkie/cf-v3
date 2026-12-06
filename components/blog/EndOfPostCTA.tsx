@@ -39,7 +39,7 @@ export function EndOfPostCTA({
           <strong>Dhaka · Remote globally</strong>
         </div>
         <div className="cf-eop-cta-meta-row cf-eop-cta-meta-muted">
-          Typical engagement: 4–12 weeks, fixed price, two senior engineers minimum.
+          Typical engagement: 4–12 weeks, fixed price, two experienced engineers minimum.
         </div>
       </div>
     </aside>

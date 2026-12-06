@@ -10,7 +10,7 @@ const STATS = [
 /** [CodeFlee, typical studio] */
 const ROWS: [string, string][] = [
   ['Tailored, from scratch solutions', 'Pre-made themes & templates'],
-  ['Senior engineers only (6+ yrs)', 'Juniors on your account'],
+  ['Experienced engineers (4 to 7 yrs)', 'Juniors on your account'],
   ['True agile: weekly shipped demos', 'So-called "agile" with no demos'],
   ['Fixed-scope, transparent pricing', 'Hidden costs on change requests'],
   ['Dedicated project lead, always on', 'Account manager churn every 6 mo.'],

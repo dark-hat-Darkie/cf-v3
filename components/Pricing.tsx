@@ -5,7 +5,7 @@ import { ArrowIcon, CheckIcon } from './site/icons';
 const tiers = [
   { name: 'Sprint', price: '$8K', sub: 'Fixed-scope, 2-week MVP', list: ['Landing page or micro-site', '2 design directions', 'Hand-off + deploy', '1 round of revisions'] },
   { name: 'Product', price: '$24K', sub: 'From 6 weeks, ships weekly', list: ['Full product build', 'Design system + motion', 'Analytics & QA', 'Weekly demos'], featured: true },
-  { name: 'Retainer', price: '$12K', sub: 'Per month · rolling', list: ['Dedicated senior team', 'Roadmap + experiments', 'Async + weekly sync', 'Cancel anytime'] },
+  { name: 'Retainer', price: '$12K', sub: 'Per month · rolling', list: ['Dedicated core team', 'Roadmap + experiments', 'Async + weekly sync', 'Cancel anytime'] },
 ];
 
 export default function Pricing() {
@@ -19,7 +19,7 @@ export default function Pricing() {
           </div>
           <div className="cf-head-aside">
             <p className="cf-lead">
-              All tiers include senior engineers, weekly shipped demos, and a dedicated project lead. No trial. No lock-in.
+              All tiers include experienced engineers, weekly shipped demos, and a dedicated project lead. No trial. No lock-in.
             </p>
             <Link href={contactHref({ from: 'pricing-quote' })} className="cf-link">
               Get a custom quote <ArrowIcon size={13} className="" />

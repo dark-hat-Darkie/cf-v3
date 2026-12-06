@@ -49,7 +49,7 @@ export const DEMO_FAQ = [
   },
   {
     q: 'Who will actually work on my project?',
-    a: 'Senior engineers and designers only. The people in the kickoff call are the people in your Slack channel. No hand-off to a junior team.',
+    a: 'Engineers and designers with 4 to 7 years of hands-on experience each. The people in the kickoff call are the people in your Slack channel. No hand-off to a junior team.',
   },
   {
     q: 'Do we own the code and designs?',
@@ -69,7 +69,7 @@ export const DEMO_FAQ = [
 export const DEMO_POSTS = [
   { title: 'Shipping weekly: how we keep long projects honest.', tag: 'Engineering', date: 'Apr 2026' },
   { title: 'Design systems that survive their first redesign.', tag: 'Design', date: 'Mar 2026' },
-  { title: 'Why we stay small: the case for senior-only teams.', tag: 'Studio', date: 'Feb 2026' },
+  { title: 'Why we stay small: the case for tight-knit teams.', tag: 'Studio', date: 'Feb 2026' },
 ];
 
 /**

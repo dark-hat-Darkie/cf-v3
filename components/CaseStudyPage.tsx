@@ -218,7 +218,7 @@ export default function CaseStudyPage({ study: c, screenshots = [] }: { study: C
             {d && (
               <p className="cf-sv-total">
                 <strong>{d.duration}</strong>
-                <span>from kickoff to launch, with a {d.team.replace(' people', '-person')} senior team.</span>
+                <span>from kickoff to launch, with a {d.team.replace(' people', '-person')} core team.</span>
               </p>
             )}
           </div>
