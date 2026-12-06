@@ -10,7 +10,14 @@ export const PROJECT_TYPES = [
   'Not sure yet',
 ] as const;
 
-export const BUDGETS = ['< $10K', '$10K–$25K', '$25K–$75K', '$75K+', "Let's discuss"] as const;
+export const BUDGETS = [
+  '< $1K',
+  '$1K–$5K',
+  '$5K–$15K',
+  '$15K–$50K',
+  '$50K+',
+  "Let's discuss",
+] as const;
 
 /** Service slug (from `lib/services-data.ts`) → the project type to preselect. */
 const SERVICE_TO_PROJECT: Record<string, (typeof PROJECT_TYPES)[number]> = {
